@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 2</title>
+</head>
+<body>
+
+    <form>
+
+        <h1> Job Application</h1>
+
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name">
+        <br><br>
+
+        <label for="resume">Resume:</label><br>
+        <input type="file" id="resume" name="resume">
+        <br><br>
+
+        <label for="exp">Years of experience:</label>
+        <input type="number" name="exp" id="exp" min="0" max="50">
+        <br><br>
+
+        <label for="highestedu">Highest Education:</label>
+        <select name="highestedu" id="highrstedu">
+            <option value="">--Select--</option>
+            <option value="10">10</option>
+            <option value="12">12</option>
+            <option value="Btech">Btech</option>
+            <option value="Mtech">Mtech</option>
+
+        </select>
+<br><br>
+<fieldset>
+    <legend>Preffered Shift</legend>
+        <input type="radio" id="shift" name="shift1">
+        <label for="shift" >Morning Shift</label>
+        <input type="radio" id="shift" name="shift2">
+        <label for="shift">Night Shift</label>
+</fieldset>
+        
+
+
+
+    </form>
+</body>
+</html>
